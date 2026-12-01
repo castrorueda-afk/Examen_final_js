@@ -84,6 +84,7 @@
     '/estudiante':  { mount: (el) => Student.mount(el), private: false },
     '/login':       { mount: (el) => Auth.renderLogin(el), private: false },
     '/usuarios':    { mount: (el) => Admin.mountUsers(el), private: true },
+    '/estudiantes': { mount: (el) => Students.mount(el), private: true },
     '/examenes':    { mount: (el) => Admin.mountExams(el), private: true },
     '/resultados':  { mount: (el) => Admin.mountResults(el), private: true }
   };
